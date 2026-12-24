@@ -30,11 +30,16 @@
     .world-card__body .chip-list .world-card__cta { white-space: nowrap; font-size: clamp(7px, 3cqi, 9px); }
     .world-card__body > .chip-list + .chip-list > li:last-child { margin-inline-start: auto; }
     .world-card__body > .world-card__cta { display: flex; width: fit-content; margin-inline-start: auto; }
-    #pic-lab, #medintel, #parkwise, #lifilink { scroll-margin-top: 96px; }
+    #pic-lab, #medintel, #parkwise, #lifilink, #asha-care { scroll-margin-top: 96px; }
     /* Fit the wide project banners without trimming their lettering. */
     #medintel .project-cover { background: linear-gradient(110deg, #010e1d, #082644); }
     #parkwise .project-cover { background: linear-gradient(110deg, #062121, #09282a); }
     #lifilink .project-cover { background: linear-gradient(110deg, #010329, #0b0540); }
+    #asha-care .project-cover { background: linear-gradient(110deg, #011e24, #073a36); }
+    #lifilink .pic-media { grid-template-columns: minmax(0, 7fr) minmax(0, 11fr); }
+    .pic-resources .resource-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+    .pic-resources .resource-pair a { flex-direction: column; gap: 6px; text-align: center; line-height: 1.3; }
+    .resource-pair span { font-size: 14px; color: var(--accent-primary); }
     .world-card__img.project-cover { display: flex; align-items: center; justify-content: center; }
     .world-card__img.project-cover > img {
       width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain;
@@ -47,7 +52,7 @@
       mask-image: linear-gradient(to right, transparent, #000 4%, #000 98%, transparent), linear-gradient(transparent, #000 10%);
       mask-composite: intersect;
     }
-    #pic-lab:has(.pic-resources[open]) .card-3d__inner { transform: none !important; }
+    .world-card:has(.pic-resources[open]) .card-3d__inner { transform: none !important; }
     .pic-media { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); gap: 10px; margin: 14px 0 6px; }
     .pic-photos { display: grid; gap: 8px; }
     .pic-photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
@@ -328,18 +333,30 @@
                       <li><a class="world-card__cta" href="https://parkwise-zaid.vercel.app/" target="_blank" rel="noopener">Live App</a></li>
                       <li><a class="world-card__cta" href="https://github.com/ZaidShaikh-2005/Park-Wise" target="_blank" rel="noopener">Source Code</a></li>
                     </ul>
+                    <details class="pic-resources" id="parkwise-resources">
+                      <summary>Resources</summary>
+                      <div class="pic-photos resource-pair">
+                        <a href="./assets/parkwise-prototype.webp" target="_blank" rel="noopener">
+                          <img src="./assets/parkwise-prototype.webp" width="720" height="1280" loading="lazy" alt="ParkWise model with the entry gate and miniature parking bays">
+                          <span>Parking model ↗</span>
+                        </a>
+                        <a href="./assets/parkwise-hardware.webp" target="_blank" rel="noopener">
+                          <img src="./assets/parkwise-hardware.webp" width="720" height="1280" loading="lazy" alt="Overhead view of the sensors, barrier arm and breadboard wiring">
+                          <span>Sensors and wiring ↗</span>
+                        </a>
+                      </div>
+                    </details>
                   </div>
                 </div>
               </div>
             </li>
             <li class="world-card active card-3d" id="lifilink" data-filter-item data-category="iot & embedded">
               <span class="world-card__tag">Optical Communication</span>
-              <a href="https://github.com/ZaidShaikh-2005" target="_blank" rel="noopener" class="world-card__anchor">
                 <div class="card-3d__inner">
-                  <figure class="world-card__img project-cover">
+                  <a class="world-card__img project-cover" href="https://github.com/ZaidShaikh-2005" target="_blank" rel="noopener" aria-label="Open Zaid Shaikh’s GitHub profile">
                     <img src="./assets/images/lifilink-cover.webp" alt="LiFiLink illustration of an LED sending pulses of light to a solar panel" width="2041" height="770" loading="lazy">
-                    <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> Enter Project</span>
-                  </figure>
+                    <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> GitHub profile</span>
+                  </a>
                   <div class="world-card__panel">
                     <div class="card-3d__glass"></div>
                     <div class="card-3d__decor" aria-hidden="true">
@@ -356,18 +373,45 @@
                         <li class="chip">Li-Fi</li>
                         <li class="chip">Circuit Design</li>
                       </ul>
-                      <span class="world-card__cta"><ion-icon name="log-in-outline"></ion-icon> View project</span>
+                      <a class="world-card__cta" href="./assets/lifilink-report.pdf" target="_blank" rel="noopener">View report ↗</a>
+                      <details class="pic-resources" id="lifilink-resources">
+                        <summary>Resources</summary>
+                        <div class="pic-media">
+                          <div class="pic-photos">
+                            <a href="./assets/lifilink-demo.webp" target="_blank" rel="noopener">
+                              <img src="./assets/lifilink-demo.webp" alt="LiFiLink running with its red LEDs lit and the receiver display on" width="1280" height="1280" loading="lazy">
+                            </a>
+                            <a href="./assets/lifilink-hardware.webp" target="_blank" rel="noopener">
+                              <img src="./assets/lifilink-hardware.webp" alt="Transmitter and receiver with ESP32 boards, displays and LED arrays" width="731" height="1280" loading="lazy">
+                            </a>
+                          </div>
+                          <div class="pic-player">
+                            <video controls playsinline preload="metadata" aria-label="LiFiLink prototype demonstration" src="./assets/lifilink-demo.mp4"></video>
+                          </div>
+                        </div>
+                        <a href="./assets/lifilink-demo.mp4" download>Demo video · 0:02 <small>↓ MP4</small></a>
+                        <a href="./assets/lifilink-report.pdf" download>Project report · 57 pages <small>↓ PDF</small></a>
+                        <div class="pic-photos resource-pair">
+                          <a href="./assets/lifilink-certificate.webp" target="_blank" rel="noopener">
+                            <img src="./assets/lifilink-certificate.webp" alt="Signed LiFi project certificate" width="881" height="1280" loading="lazy">
+                            <span>Project certificate ↗</span>
+                          </a>
+                          <a href="./assets/lifilink-approval.webp" target="_blank" rel="noopener">
+                            <img src="./assets/lifilink-approval.webp" alt="Signed approval sheet for the LiFi project report" width="860" height="1280" loading="lazy">
+                            <span>Approval sheet ↗</span>
+                          </a>
+                        </div>
+                      </details>
                     </div>
                   </div>
                 </div>
-              </a>
             </li>
 
             <li class="world-card active card-3d" id="asha-care" data-filter-item data-category="web development">
               <span class="world-card__tag">GitHub Community</span>
               <div class="card-3d__inner">
-                <figure class="world-card__img">
-                  <img src="./assets/images/asha-care.svg" alt="ASHA Care — family and community healthcare management" loading="lazy" width="960" height="560">
+                <figure class="world-card__img project-cover">
+                  <img src="./assets/images/asha-care-cover.webp" alt="ASHA Care — community health worker using a tablet" loading="lazy" width="2041" height="770">
                 </figure>
                 <div class="world-card__panel">
                   <div class="card-3d__glass"></div>
@@ -432,6 +476,11 @@
 
   <!-- scripts -->
   <script>
+    const liFiResources = document.getElementById('lifilink-resources');
+    liFiResources.addEventListener('toggle', () => {
+      if (!liFiResources.open) liFiResources.querySelector('video').pause();
+    });
+
     // Keep the Proteus download and folder link usable even when GitHub's API is unavailable.
     (() => {
       const panel = document.getElementById('pic-resources');
