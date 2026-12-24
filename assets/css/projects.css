@@ -229,3 +229,17 @@
 @media (min-width: 1024px) {
 
   .world-list { grid-template-columns: repeat(2, 1fr); }}
+
+/* A click on a ParkWise link should not leave a second edge around the card. */
+#parkwise:focus-within .card-3d__inner {
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Restore the resting state on pointer exit, keeping keyboard focus visible. */
+#parkwise:focus-within:not(:hover):not(:has(:focus-visible)) .card-3d__inner {
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-card);
+}
+
+#parkwise:focus-within:not(:hover):not(:has(:focus-visible)) .world-card__enter { opacity: 0; }
+#parkwise:focus-within:not(:hover):not(:has(:focus-visible)) .world-card__img img { transform: none; }
