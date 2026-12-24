@@ -21,6 +21,24 @@
   <link rel="stylesheet" href="./assets/css/music.css">
  <link rel="stylesheet" href="./assets/css/projects.css">
 
+  <style>
+    .world-card .world-card__desc { color: var(--ink-1); }
+    .world-card__desc + .world-card__desc { margin-top: 6px; }
+    .world-card__desc strong { color: var(--ink-0); }
+    .world-card .world-card__tag { max-width: calc(100% - 24px); line-height: 1.35; white-space: normal; }
+    .pic-resources { margin-top: 16px; border-top: 1px solid var(--border-color); }
+    .pic-resources summary { cursor: pointer; padding-top: 12px; color: var(--accent-primary); font-size: 16px; font-weight: 700; }
+    .pic-resources summary::marker { font-size: 12px; }
+    .pic-resources a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; color: var(--ink-0); font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+    .pic-resources a:hover, .pic-resources summary:hover { text-decoration: underline; }
+    .pic-resources a:focus-visible, .pic-resources summary:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
+    .pic-resources small { font-size: 13px; font-weight: 600; color: var(--accent-primary); white-space: nowrap; }
+    .pic-resources .pic-folder { color: var(--accent-primary); justify-content: flex-start; }
+    .pic-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); gap: 8px; }
+    .pic-gallery:not(:empty) { margin: 12px 0 6px; }
+    .pic-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; border: 1px solid var(--border-color); }
+  </style>
+
   <!-- fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -192,13 +210,21 @@
                       <li><a class="world-card__cta" href="https://pic-lab-zaid.vercel.app/" target="_blank" rel="noopener">3D Board</a></li>
                       <li><a class="world-card__cta" href="https://github.com/ZaidShaikh-2005/PIC-Lab" target="_blank" rel="noopener">Source Code</a></li>
                     </ul>
+                    <details class="pic-resources" id="pic-resources">
+                      <summary>Resources</summary>
+                      <div class="pic-gallery"></div>
+                      <a href="https://github.com/ZaidShaikh-2005/PIC-Lab/raw/refs/heads/main/reference/DEVBOARD.pdsprj" target="_blank" rel="noopener">Proteus project <small>↓ .pdsprj</small></a>
+                      <div class="pic-files"></div>
+                      <p class="world-card__desc" role="status"></p>
+                      <a class="pic-folder" href="https://github.com/ZaidShaikh-2005/PIC-Lab/tree/main/reference" target="_blank" rel="noopener">Browse all files on GitHub ↗</a>
+                    </details>
                   </div>
                 </div>
               </div>
             </li>
 
             <li class="world-card active card-3d" id="medintel" data-filter-item data-category="web development">
-              <span class="world-card__tag">World 01</span>
+              <span class="world-card__tag">Samarthya Hackathon</span>
               <div class="card-3d__inner">
                 <a href="https://medintel-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img" aria-label="Open the MedIntel live app">
                   <img src="./assets/images/project-1.jpg" alt="MedIntel" loading="lazy">
@@ -212,7 +238,8 @@
                   </div>
                   <div class="world-card__body card-3d__content">
                     <h3 class="world-card__title">MedIntel</h3>
-                    <p class="world-card__desc">AI-Powered Remote Healthcare & Patient Monitoring Platform. Real-time and historical monitoring of vitals, with an AI disease-prediction module (91.7% accuracy) and Kimi-K2.6/Ollama-powered health explanations.</p>
+                    <p class="world-card__desc">The dashboard shows live vital signs alongside earlier readings. It includes an experimental disease prediction model (91.7% reported accuracy) and AI explanations using Kimi-K2.6 and Ollama.</p>
+                    <p class="world-card__desc"><strong>Samarthya 2026</strong> · I built MedIntel for the hackathon to show how a care team could monitor patients remotely.</p>
                     <ul class="chip-list">
                       <li class="chip">Python</li>
                       <li class="chip">Django REST</li>
@@ -230,7 +257,7 @@
               </div>
             </li>
             <li class="world-card active card-3d" id="parkwise" data-filter-item data-category="iot & embedded">
-              <span class="world-card__tag">World 02</span>
+              <span class="world-card__tag">Client Project</span>
               <div class="card-3d__inner">
                 <a href="https://parkwise-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img" aria-label="Open the ParkWise live app">
                   <img src="./assets/images/project-2.png" alt="ParkWise" loading="lazy">
@@ -244,7 +271,8 @@
                   </div>
                   <div class="world-card__body card-3d__content">
                     <h3 class="world-card__title">ParkWise</h3>
-                    <p class="world-card__desc">Intelligent Parking Management & Reservation Platform. Django + REST API platform for vehicle registration, slot allocation, reservations, and admin dashboards, synced with ESP32/MQTT hardware. Commercially licensed for INR 7,000.</p>
+                    <p class="world-card__desc">Drivers can register a vehicle, reserve a parking space and use a booking token at the gate. The Django dashboard connects to an ESP32 over MQTT to verify each booking.</p>
+                    <p class="world-card__desc"><strong>Delivery</strong> · I built ParkWise for an individual client and delivered it under a ₹7,000 commercial licence.</p>
                     <ul class="chip-list">
                       <li class="chip">Python</li>
                       <li class="chip">Django</li>
@@ -261,7 +289,7 @@
               </div>
             </li>
             <li class="world-card active card-3d" data-filter-item data-category="iot & embedded">
-              <span class="world-card__tag">World 03</span>
+              <span class="world-card__tag">Optical Communication</span>
               <a href="https://github.com/ZaidShaikh-2005" target="_blank" rel="noopener" class="world-card__anchor">
                 <div class="card-3d__inner">
                   <figure class="world-card__img">
@@ -276,7 +304,8 @@
                     </div>
                     <div class="world-card__body card-3d__content">
                       <h3 class="world-card__title">LiFiLink</h3>
-                      <p class="world-card__desc">Real-Time Optical Wireless Communication System. ESP32-based Li-Fi system with OOK modulation, LED transmission, and a solar-panel receiver for real-time text, image, and video transfer over visible light.</p>
+                      <p class="world-card__desc">I built a Li-Fi prototype that transmits text, images and video in real time over visible light.</p>
+                      <p class="world-card__desc"><strong>How it works</strong> · An ESP32 switches an LED on and off to encode the data. A solar panel receives the light pulses and converts them into an electrical signal.</p>
                       <ul class="chip-list">
                         <li class="chip">C++</li>
                         <li class="chip">ESP32</li>
@@ -291,7 +320,7 @@
             </li>
 
             <li class="world-card active card-3d" id="asha-care" data-filter-item data-category="web development">
-              <span class="world-card__tag">World 04</span>
+              <span class="world-card__tag">GitHub Community</span>
               <div class="card-3d__inner">
                 <a href="https://zaidshaikh-2005.github.io/Asha-Care/" target="_blank" rel="noopener" class="world-card__img" aria-label="Open the ASHA Care demo">
                   <img src="./assets/images/asha-care.svg" alt="ASHA Care — family and community healthcare management" loading="lazy" width="960" height="560">
@@ -305,7 +334,8 @@
                   </div>
                   <div class="world-card__body card-3d__content">
                     <h3 class="world-card__title">ASHA Care</h3>
-                    <p class="world-card__desc">Family & Community Management for ASHA workers. A Django application for family and member records, ward details, BPL status, and chronic health flags, with PIN-based access and searchable records. Packaged as a Windows desktop app and delivered to a GitHub community member for ₹5,000.</p>
+                    <p class="world-card__desc">ASHA workers can search family records, update member details and track ward information, BPL status and chronic conditions. The app uses a PIN to control access.</p>
+                    <p class="world-card__desc"><strong>Community support</strong> · I helped a GitHub Community member turn their workflow for managing family records into a Windows app, which I delivered for ₹5,000.</p>
                     <ul class="chip-list">
                       <li class="chip">Python</li>
                       <li class="chip">Django</li>
@@ -313,7 +343,10 @@
                       <li class="chip">JavaScript</li>
                       <li class="chip">PyInstaller</li>
                     </ul>
-                    <a class="world-card__cta" href="https://zaidshaikh-2005.github.io/Asha-Care/" target="_blank" rel="noopener"><ion-icon name="log-in-outline" aria-hidden="true"></ion-icon> Try live demo</a>
+                    <ul class="chip-list">
+                      <li><a class="world-card__cta" href="https://zaidshaikh-2005.github.io/Asha-Care/" target="_blank" rel="noopener"><ion-icon name="log-in-outline" aria-hidden="true"></ion-icon> Try live demo</a></li>
+                      <li><a class="world-card__cta" href="https://github.com/orgs/community/discussions/208038" target="_blank" rel="noopener">Community thread</a></li>
+                    </ul>
                     <a href="https://github.com/ZaidShaikh-2005/Asha-Care/raw/refs/heads/main/installer/AshaNurseApp_Setup_v1.1.1.exe" style="display:block;width:min(100%, 350px);margin-top:14px;">
                       <img src="https://github.com/ZaidShaikh-2005/Asha-Care/raw/main/docs/media/download-windows.svg" alt="Download ASHA Care for Windows — version 1.1.1" width="350" height="64" loading="lazy" style="display:block;width:100%;height:auto;">
                     </a>
@@ -356,6 +389,68 @@
   </div>
 
   <!-- scripts -->
+  <script>
+    // Keep the Proteus download and folder link usable even when GitHub's API is unavailable.
+    (() => {
+      const panel = document.getElementById('pic-resources');
+      const gallery = panel.querySelector('.pic-gallery');
+      const files = panel.querySelector('.pic-files');
+      const status = panel.querySelector('[role="status"]');
+      const folder = 'ZaidShaikh-2005/PIC-Lab';
+      let loaded = false;
+      let loading = false;
+
+      panel.addEventListener('toggle', async () => {
+        if (!panel.open || loaded || loading) return;
+        loading = true;
+        status.textContent = 'Checking for more files…';
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 8000);
+        try {
+          const url = 'https://api.github.com/repos/' + folder + '/contents/reference?ref=main';
+          const response = await fetch(url, { signal: controller.signal, credentials: 'omit' });
+          if (!response.ok) throw new Error('Folder unavailable');
+          const items = await response.json();
+          const photos = document.createDocumentFragment();
+          const downloads = document.createDocumentFragment();
+          for (const { name, type } of items) {
+            if (type !== 'file' || name === 'DEVBOARD.pdsprj') continue;
+            const photo = /\.(jpe?g|webp|png|avif)$/i.test(name);
+            if (!photo && !/\.(zip|pdsprj|kicad_(pro|sch|pcb)|pdf|step|stp|hex)$/i.test(name)) continue;
+            const link = document.createElement('a');
+            const filename = encodeURIComponent(name);
+            const label = name.replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ');
+            link.target = '_blank';
+            link.rel = 'noopener';
+            if (photo) {
+              const img = document.createElement('img');
+              img.loading = 'lazy';
+              img.alt = 'PIC-Lab · ' + label;
+              img.src = 'https://raw.githubusercontent.com/' + folder + '/main/reference/' + filename;
+              link.href = img.src;
+              link.append(img);
+              photos.append(link);
+            } else {
+              link.href = 'https://github.com/' + folder + '/raw/refs/heads/main/reference/' + filename;
+              const ext = document.createElement('small');
+              ext.textContent = '↓ ' + name.slice(name.lastIndexOf('.'));
+              link.append(label, ext);
+              downloads.append(link);
+            }
+          }
+          gallery.replaceChildren(photos);
+          files.replaceChildren(downloads);
+          loaded = true;
+          status.textContent = '';
+        } catch {
+          status.textContent = 'Open the GitHub folder below to see all available files.';
+        } finally {
+          clearTimeout(timer);
+          loading = false;
+        }
+      });
+    })();
+  </script>
   <script type="module" src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"></script>
   <audio id="portfolio-music" data-background-music loop preload="auto">
     <source src="./assets/audio/quiet-worlds.mp3" type="audio/mpeg">
