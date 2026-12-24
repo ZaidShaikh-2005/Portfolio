@@ -26,9 +26,10 @@
     .world-card__desc + .world-card__desc { margin-top: 6px; }
     .world-card__desc strong { color: var(--ink-0); }
     .world-card .world-card__tag { max-width: calc(100% - 24px); line-height: 1.35; white-space: normal; }
-    .chip-list.pic-actions { container-type: inline-size; column-gap: 12px; }
-    .pic-actions .world-card__cta { white-space: nowrap; font-size: clamp(7px, 3cqi, 9px); }
-    .pic-actions > li:last-child { margin-inline-start: auto; }
+    .world-card__body > .chip-list + .chip-list { container-type: inline-size; column-gap: 12px; }
+    .world-card__body .chip-list .world-card__cta { white-space: nowrap; font-size: clamp(7px, 3cqi, 9px); }
+    .world-card__body > .chip-list + .chip-list > li:last-child { margin-inline-start: auto; }
+    .world-card__body > .world-card__cta { display: flex; width: fit-content; margin-inline-start: auto; }
     .pic-resources { margin-top: 16px; border-top: 1px solid var(--border-color); }
     .pic-resources summary { cursor: pointer; padding-top: 12px; color: var(--accent-primary); font-size: 16px; font-weight: 700; }
     .pic-resources summary::marker { font-size: 12px; }
