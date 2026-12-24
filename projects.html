@@ -45,12 +45,9 @@
       width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain;
       mask-image: linear-gradient(transparent, #000 16%, #000 84%, transparent);
     }
-    /* Continue the tabletop at the edges, keeping the entire board below the award tag. */
-    #pic-lab .world-card__img { background: #efd1a8 url("https://raw.githubusercontent.com/ZaidShaikh-2005/PIC-Lab/main/reference/PIC-Lab-Board.webp") center top / 100% 1100% no-repeat; }
-    #pic-lab .world-card__img > img {
-      position: absolute; inset: 14px 0 auto; margin: auto; width: auto; max-width: 100%; height: 100%; object-fit: contain;
-      mask-image: linear-gradient(to right, transparent, #000 4%, #000 98%, transparent), linear-gradient(transparent, #000 10%);
-      mask-composite: intersect;
+    #pic-lab .project-cover { background: linear-gradient(105deg, #010b1f, #003337); }
+    #pic-lab .project-cover > img {
+      mask-image: linear-gradient(transparent, #000 7%, #000 93%, transparent);
     }
     .world-card:has(.pic-resources[open]) .card-3d__inner { transform: none !important; }
     .pic-media { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); gap: 10px; margin: 14px 0 6px; }
@@ -216,8 +213,8 @@
             <li class="world-card active card-3d" id="pic-lab" data-filter-item data-category="iot &amp; embedded">
               <span class="world-card__tag">Joint 1st Place · Rank 1</span>
               <div class="card-3d__inner">
-                <a class="world-card__img" href="https://pic-lab-zaid.vercel.app/" target="_blank" rel="noopener" aria-label="Open the PIC-Lab 3D Board Explorer">
-                  <img src="https://raw.githubusercontent.com/ZaidShaikh-2005/PIC-Lab/main/reference/PIC-Lab-Board.webp" alt="Top view of the assembled PIC18F4550 development board" width="1280" height="960">
+                <a class="world-card__img project-cover" href="https://pic-lab-zaid.vercel.app/" target="_blank" rel="noopener" aria-label="Open the PIC-Lab 3D Board Explorer">
+                  <img src="./assets/images/pic-lab-cover.webp" alt="PIC LAB — PIC18F4550 development board" width="1672" height="941">
                   <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> Open 3D Board</span>
                 </a>
                 <div class="world-card__panel">
