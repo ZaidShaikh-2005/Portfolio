@@ -26,6 +26,9 @@
     .world-card__desc + .world-card__desc { margin-top: 6px; }
     .world-card__desc strong { color: var(--ink-0); }
     .world-card .world-card__tag { max-width: calc(100% - 24px); line-height: 1.35; white-space: normal; }
+    .chip-list.pic-actions { container-type: inline-size; column-gap: 12px; }
+    .pic-actions .world-card__cta { white-space: nowrap; font-size: clamp(7px, 3cqi, 9px); }
+    .pic-actions > li:last-child { margin-inline-start: auto; }
     .pic-resources { margin-top: 16px; border-top: 1px solid var(--border-color); }
     .pic-resources summary { cursor: pointer; padding-top: 12px; color: var(--accent-primary); font-size: 16px; font-weight: 700; }
     .pic-resources summary::marker { font-size: 12px; }
@@ -205,7 +208,7 @@
                       <li class="chip">Proteus</li>
                       <li class="chip">Firmware Simulation</li>
                     </ul>
-                    <ul class="chip-list">
+                    <ul class="chip-list pic-actions">
                       <li><a class="world-card__cta" href="https://pic-lab-zaid.vercel.app/simulation" target="_blank" rel="noopener">Simulator</a></li>
                       <li><a class="world-card__cta" href="https://pic-lab-zaid.vercel.app/" target="_blank" rel="noopener">3D Board</a></li>
                       <li><a class="world-card__cta" href="https://github.com/ZaidShaikh-2005/PIC-Lab" target="_blank" rel="noopener">Source Code</a></li>
