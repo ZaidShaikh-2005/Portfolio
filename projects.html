@@ -30,7 +30,16 @@
     .world-card__body .chip-list .world-card__cta { white-space: nowrap; font-size: clamp(7px, 3cqi, 9px); }
     .world-card__body > .chip-list + .chip-list > li:last-child { margin-inline-start: auto; }
     .world-card__body > .world-card__cta { display: flex; width: fit-content; margin-inline-start: auto; }
-    #pic-lab { scroll-margin-top: 96px; }
+    #pic-lab, #medintel, #parkwise, #lifilink { scroll-margin-top: 96px; }
+    /* Fit the wide project banners without trimming their lettering. */
+    #medintel .project-cover { background: linear-gradient(110deg, #010e1d, #082644); }
+    #parkwise .project-cover { background: linear-gradient(110deg, #062121, #09282a); }
+    #lifilink .project-cover { background: linear-gradient(110deg, #010329, #0b0540); }
+    .world-card__img.project-cover { display: flex; align-items: center; justify-content: center; }
+    .world-card__img.project-cover > img {
+      width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain;
+      mask-image: linear-gradient(transparent, #000 16%, #000 84%, transparent);
+    }
     /* Continue the tabletop at the edges, keeping the entire board below the award tag. */
     #pic-lab .world-card__img { background: #efd1a8 url("https://raw.githubusercontent.com/ZaidShaikh-2005/PIC-Lab/main/reference/PIC-Lab-Board.webp") center top / 100% 1100% no-repeat; }
     #pic-lab .world-card__img > img {
@@ -261,8 +270,8 @@
             <li class="world-card active card-3d" id="medintel" data-filter-item data-category="web development">
               <span class="world-card__tag">Samarthya Hackathon</span>
               <div class="card-3d__inner">
-                <a href="https://medintel-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img" aria-label="Open the MedIntel live app">
-                  <img src="./assets/images/project-1.jpg" alt="MedIntel" loading="lazy">
+                <a href="https://medintel-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img project-cover" aria-label="Open the MedIntel live app">
+                  <img src="./assets/images/medintel-cover.webp" alt="MedIntel — Remote Healthcare and Patient Monitoring" width="2170" height="725" loading="lazy">
                   <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> Open Live App</span>
                 </a>
                 <div class="world-card__panel">
@@ -294,8 +303,8 @@
             <li class="world-card active card-3d" id="parkwise" data-filter-item data-category="iot & embedded">
               <span class="world-card__tag">Final-Year Project</span>
               <div class="card-3d__inner">
-                <a href="https://parkwise-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img" aria-label="Open the ParkWise live app">
-                  <img src="./assets/images/project-2.png" alt="ParkWise" loading="lazy">
+                <a href="https://parkwise-zaid.vercel.app/" target="_blank" rel="noopener" class="world-card__img project-cover" aria-label="Open the ParkWise live app">
+                  <img src="./assets/images/parkwise-cover.webp" alt="ParkWise — Parking Management System with a smart entry gate" width="2048" height="768" loading="lazy">
                   <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> Open Live App</span>
                 </a>
                 <div class="world-card__panel">
@@ -323,12 +332,12 @@
                 </div>
               </div>
             </li>
-            <li class="world-card active card-3d" data-filter-item data-category="iot & embedded">
+            <li class="world-card active card-3d" id="lifilink" data-filter-item data-category="iot & embedded">
               <span class="world-card__tag">Optical Communication</span>
               <a href="https://github.com/ZaidShaikh-2005" target="_blank" rel="noopener" class="world-card__anchor">
                 <div class="card-3d__inner">
-                  <figure class="world-card__img">
-                    <img src="./assets/images/project-3.jpg" alt="LiFiLink" loading="lazy">
+                  <figure class="world-card__img project-cover">
+                    <img src="./assets/images/lifilink-cover.webp" alt="LiFiLink illustration of an LED sending pulses of light to a solar panel" width="2041" height="770" loading="lazy">
                     <span class="world-card__enter"><ion-icon name="log-in-outline"></ion-icon> Enter Project</span>
                   </figure>
                   <div class="world-card__panel">
