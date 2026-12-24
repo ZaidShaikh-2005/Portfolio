@@ -56,13 +56,13 @@ A healthcare project combining patient records, sensor measurements, historical 
 
 [View my project portfolio →](https://zaidshaikh-2005.github.io/Portfolio/projects.html)
 
-### LiFiLink · Optical Wireless Communication
+### [LiFiLink · Optical Wireless Communication](https://github.com/ZaidShaikh-2005/LiFiLink)
 
-An embedded communication project exploring visible-light data transmission using ESP32 modules, LED transmission, a solar-panel receiver, and on-off keying modulation.
+For our diploma project, we used two ESP32 boards to send text and 128×64 monochrome images over visible light. We compared an LDR with a small solar panel to see which one could read the LED pulses more reliably.
 
-**Focus:** C++, ESP32, embedded firmware, circuit design.
+**Focus:** C++, ESP32, on-off keying, circuit design.
 
-[View my project portfolio →](https://zaidshaikh-2005.github.io/Portfolio/projects.html)
+[Explore repository →](https://github.com/ZaidShaikh-2005/LiFiLink) · [View prototype →](https://zaidshaikh-2005.github.io/Portfolio/projects.html#lifilink)
 
 ## Technologies
 
